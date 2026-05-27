@@ -32,12 +32,12 @@ export function Navbar() {
         className={`mx-auto flex max-w-7xl items-center justify-between rounded-2xl px-4 py-3 transition-all ${
           scrolled ? "glass-strong" : ""
         }`}
-      >
-        <a href="#hero" className="flex items-center gap-2">
+      ><a href="#hero" className="flex items-center gap-2">
           <span className="font-display text-xl font-bold tracking-wider text-gradient">
-            ORSHU.AI
+            HEY I'M
           </span>
         </a>
+        
 
         <ul className="hidden items-center gap-1 lg:flex">
           {links.map((l) => (
